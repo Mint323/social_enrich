@@ -1,0 +1,15 @@
+.env
+*.log
+*.pid
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# 本地批量数据/抓取结果
+scripts/data/
+outputs/
+output/
+*.sqlite
+*.db
